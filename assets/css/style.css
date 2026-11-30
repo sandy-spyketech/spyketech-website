@@ -1753,3 +1753,33 @@ table.data--wrap th {
   background: var(--color-accent-strong);
   vertical-align: 0.1em;
 }
+
+/* ---------- Article spacing: space before headings and lists ---------- */
+.prose h2 {
+  font-size: var(--text-xl);
+  color: var(--color-text);
+  margin-top: var(--space-10);
+  margin-bottom: var(--space-4);
+}
+.prose > h2:first-child {
+  margin-top: 0;
+}
+.prose p + h2,
+.prose ul + h2,
+.prose ol + h2 {
+  margin-top: var(--space-10);
+}
+.prose h2 + p,
+.prose h2 + ul,
+.prose h2 + ol {
+  margin-top: 0;
+}
+.prose ol {
+  display: grid;
+  gap: var(--space-3);
+  padding-left: var(--space-6);
+}
+.prose p + ol,
+.prose ol + p {
+  margin-top: var(--space-5);
+}
